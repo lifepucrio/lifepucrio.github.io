@@ -41,58 +41,58 @@ const SLOT_FIELDS  = { codigo: 0, fim: 1, disciplina: 2, turma: 3, sala: 4, peri
 // COLOR MAP  (codigo → fill arguments)
 // ============================================================
 const COLOR_GROUPS = [
-  {
+  { //linguagens
     color: [23, 173, 245, 150],
     codes: ['DSG1841','DSG1843','DSG1845','DSG1846','DSG1848','DSG1850',
             'DSG1849','DSG1851','DSG1852','DSG1854','DSG1853','DSG1855',
             'DSG1856','DSG1857'],
   },
-  {
+  { //praticas
     color: [0, 176, 160, 150],
     codes: ['DSG1842','DSG1844','DSG1847','DSG1861','DSG1862',
             'DSG1863','DSG1864','DSG1865','DSG1866','DSG1867'],
   },
-  {
+  {  //estudios
     color: [255, 122, 129, 150],
     codes: ['DSG1811','DSG1812'],
   },
-  {
+  {  //projetos
     color: [248, 0, 24, 200],
     codes: ['DSG1813','DSG1814','DSG1815','DSG1500','DSG1300','DSG1400',
             'DSG1816','DSG1900','DSG1910','DSG1911','DSG1912','DSG1913',
             'DSG1914','DSG1915','DSG1920','DSG1921','DSG1922','DSG1923',
             'DSG1924','DSG1925'],
   },
-  {
+  {  //historia e teoria
     color: [216, 104, 223, 200],
     codes: ['DSG1821','DSG1822','DSG1823','DSG1824','DSG1825','DSG1826'],
   },
-  {
+  {  //optativas historia da arte e do design
     color: [169, 65, 171, 200],
     codes: ['DSG1423','DSG1830','DSG1831','DSG1832','DSG1833'],
   },
-  {
+  {  //CE
     color: [209, 163, 175, 200],
     codes: ['DSG1801','DSG1802','DSG1803','DSG1804','DSG1805',
             'DSG1806','DSG1901','DSG1902'],
   },
-  {
+  {  //optativas de enfase
     color: [242, 179, 58, 200],
-    codes: ['DSG1145','DSG1424','DSG1926','DSG1929','DSG1931','DSG1932',
-            'DSG1933','DSG1934','DSG1937','DSG1941','DSG1942','DSG1943','DSG1944',
-            'DSG1945','DSG1946','DSG1948','DSG1949','DSG1950','DSG1951',
+    codes: ['DSG1145','DSG1424','DSG1926','DSG1929','DSG1930','DSG1931','DSG1932',
+            'DSG1933','DSG1934','DSG1937','DSG1939','DSG1941','DSG1942','DSG1943','DSG1944',
+            'DSG1945','DSG1946','DSG1947','DSG1948','DSG1949','DSG1950','DSG1951',
             'DSG1952','DSG1953','DSG1954','DSG1955','DSG1956','DSG1957','DSG1958',
             'DSG1959','DSG1960','DSG1961','DSG1962','DSG1963','DSG1964','DSG1965',
             'DSG1966','DSG1967'],
   },
-  {
+  {  //optativas oficina de enfase
     color: [39, 123, 61, 200],
     codes: ['DSG1927','DSG1928','DSG1971','DSG1972','DSG1973','DSG1974',
             'DSG1975','DSG1976','DSG1977','DSG1978','DSG1979','DSG1981',
             'DSG1982','DSG1983','DSG1984','DSG1985','DSG1986','DSG1987',
             'DSG1988','DSG1989','DSG1990','DSG1991','DSG1992','DSG1993','DSG1994'],
   },
-  {
+  {  //optativas desenho de enfase
     color: [0, 119, 165, 200],
     codes: ['DSG1807','DSG1808','DSG1969','DSG1995','DSG1996','DSG1997','DSG1998','DSG1999'],
   },
